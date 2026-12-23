@@ -1,0 +1,6 @@
+com\studentportal\LoginServlet.class
+com\studentportal\LogoutServlet.class
+com\studentportal\RegisterServlet.class
+com\studentportal\HelloServlet.class
+com\studentportal\UserStore.class
+com\studentportal\Student.class
